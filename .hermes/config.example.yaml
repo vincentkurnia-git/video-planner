@@ -1,0 +1,7 @@
+# Copy this block into your ~/.hermes/config.yaml and replace the URL with your deployed AI Video Workflow Studio URL.
+mcp_servers:
+  ai_video_workflow_studio:
+    url: "http://localhost:3000/mcp"
+    enabled: true
+    timeout: 120
+    connect_timeout: 30
